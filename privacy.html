@@ -23,6 +23,7 @@
 <li><strong>Your products and meals</strong> — anything you add or edit.</li>
 </ul>
 <p>This data is stored in a local database inside the app. It is not uploaded to me or to anyone else. Like other app data, it may be included in your device backups if you use iCloud or computer backups; those backups are controlled by Apple and by you.</p>
+<p><strong>Backup to your iCloud</strong> (from version 1.0.11): if it is on (Me → iCloud backup, on by default), a copy of your food log, weights, products and plan is kept in your own iCloud Drive under Apple’s terms, so it comes back after a reinstall or on a new phone. I have no access to it and nothing is sent to my server. Turning it off deletes the copy from iCloud.</p>
 
 <h2>What leaves your phone</h2>
 <p>To find foods, Efaga uses <a href="https://world.openfoodfacts.org">Open Food Facts</a>, a free public food database run by the non-profit Open Food Facts association (France).</p>
@@ -67,13 +68,13 @@
 <p>Once, after setup, the app shows Apple’s “Allow to track” prompt. Only if you allow it, the SDK also sends Meta your phone’s advertising identifier (IDFA) so Meta can match the install to the ad you saw. If you don’t, advertiser tracking stays off in the SDK and the IDFA is never read. You can change your answer any time in Settings → Privacy &amp; Security → Tracking. Either way, Meta does not receive your food, weight, profile, photos, recipes or anything you typed. Meta uses this to measure and improve my ads, under its <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>. You can limit how Meta uses activity from apps in your Facebook or Instagram settings (Accounts Center → Your information and permissions → Your activity off Meta technologies).</p>
 
 <h2>Camera</h2>
-<p>Efaga asks for the camera to read barcodes and, when you tap Snap, to take a photo for Efi to read (see above). Barcodes are read on the device. A photo is sent only when you tap Snap, and it is not saved on the phone or on my server.</p>
+<p>Efaga asks for the camera to read barcodes and, when you tap Snap, to take a photo for Efi to read (see above). Barcodes are read on the device. A photo is sent only when you tap Snap, and it is not saved on the phone or on my server. From version 1.0.11 you can also pick a photo you already have: Apple’s photo picker hands the app only the photo you choose (and its date, to log the meal to that day), so Efaga does not get access to your photo library.</p>
 
 <h2>Reports you share</h2>
 <p>If you create a PDF report, it is made on your phone and goes only where you send it through the iOS share sheet. It contains your logged food and your daily norm, not your weight, height or age.</p>
 
 <h2>Deleting your data</h2>
-<p>You can delete single entries in the Diary. To delete everything on the phone, delete the app from your iPhone — that removes its database for good. The only thing I hold about you is the account record, if you signed in; “Delete account” removes it (see “Your account”). Everything else lives on your phone, so there is nothing more to request from me.</p>
+<p>You can delete single entries in the Diary. To delete everything on the phone, delete the app from your iPhone — that removes its database for good; if the iCloud backup is on, turn it off first (Me → iCloud backup) to delete the copy in your iCloud too. The only thing I hold about you is the account record, if you signed in; “Delete account” removes it (see “Your account”). Everything else lives on your phone, so there is nothing more to request from me.</p>
 
 <h2>Apple Health</h2>
 <p>If you connect Apple Health, Efaga reads one thing from it: your active energy (the Move ring), day by day for the last 14 days. From it the app works out an average and adjusts your daily calorie target. Efaga keeps only that average on your phone, never sends Health data anywhere — not to my server, not to anyone else — and never writes to Health. You can turn access off at any time in the Health app → your profile picture → Apps → Efaga.</p>
